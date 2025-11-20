@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="cruddemo" />
+        <module name="jpa.advanced" />
+        <module name="restAPIs" />
+        <module name="aopdemo" />
+        <module name="myapp" />
+        <module name="2.spring.boot.demo" />
+        <module name="cruddemo (1) (com.example3)" />
+      </profile>
+      <profile name="Annotation profile for restAPIs2" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/unknown/lombok-unknown.jar" />
+        </processorPath>
+        <module name="restAPIs2 (1)" />
+        <module name="restAPIs2" />
+        <module name="security" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="2.spring.boot.demo" target="17" />
+      <module name="aopdemo" target="17" />
+      <module name="cruddemo" target="17" />
+      <module name="cruddemo (1) (com.example3)" target="17" />
+      <module name="jpa.advanced" target="17" />
+      <module name="myapp" target="17" />
+      <module name="restAPIs" target="17" />
+      <module name="restAPIs2" target="17" />
+      <module name="restAPIs2 (1)" target="17" />
+      <module name="security" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="2.spring.boot.demo" options="-parameters" />
+      <module name="aopdemo" options="-parameters" />
+      <module name="cruddemo" options="-parameters" />
+      <module name="cruddemo (1) (com.example3)" options="-parameters" />
+      <module name="jpa.advanced" options="-parameters" />
+      <module name="myapp" options="-parameters" />
+      <module name="restAPIs" options="-parameters" />
+      <module name="restAPIs2" options="-parameters" />
+      <module name="restAPIs2 (1)" options="-parameters" />
+      <module name="security" options="-parameters" />
+    </option>
+  </component>
+</project>
